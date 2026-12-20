@@ -3,7 +3,7 @@
 
 package:
   name: r-academictwitter
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1cfefca891c7e56a3c94c5b8c7443af1070ae2c22cf1ed7f896a45f19007b614
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
